@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberCactus</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌵</text></svg>" />
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <header id="topbar">
+    <div class="brand">🌵 CyberCactus</div>
+    <div class="cur" title="Bits: compra dispositivos y cables"><span class="ic">◆</span><b id="cur-bits">0</b><small>bits</small></div>
+    <div class="cur" title="Puntos OSI: árbol de habilidades"><span class="ic osi">◈</span><b id="cur-osi">0</b><small>OSI</small><div class="prog"><div id="cur-osi-prog"></div></div></div>
+    <div class="cur" title="Contratos: contrata a terceros"><span class="ic con">⚑</span><b id="cur-contracts">0</b><small>contratos</small></div>
+    <div class="cur" title="SecOps: herramientas Blue Team"><span class="ic sec">🛡</span><b id="cur-secops">0</b><small>SecOps</small></div>
+    <div class="integrity" title="Integridad de la red: si llega a 0, la run termina">
+      <div class="ibar"><div id="integrity-bar"></div></div><span id="integrity-text"></span>
+    </div>
+    <div class="meta-info"><span id="clock">0:00</span><span id="threat"></span><span id="boon-timer"></span></div>
+    <div id="speed">
+      <button data-speed="pause" title="Pausa [Espacio]">❚❚</button>
+      <button data-speed="1">1×</button>
+      <button data-speed="2">2×</button>
+      <button data-speed="3">3×</button>
+    </div>
+  </header>
+
+  <nav id="toolbar"></nav>
+
+  <aside id="panel">
+    <div id="tabs">
+      <button data-tab="skills">Skills OSI</button>
+      <button data-tab="blue">Blue Team</button>
+      <button data-tab="hires">Contratos</button>
+      <button data-tab="info">Info</button>
+    </div>
+    <div id="panel-body"></div>
+  </aside>
+
+  <div id="log"></div>
+  <div id="toast"></div>
+  <div id="overlay" class="hidden"></div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
